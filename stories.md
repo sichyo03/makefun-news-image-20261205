@@ -1,5 +1,309 @@
 # Story log for the 5 December 2026 front page
 
+> **v38 candidate (2026-12-07 improve pass, 05:17 WIB):** one change against
+> the top-10 scan — brief 18 "BRASÍLIA — Brazil economy shrinks 0.4% —
+> IBGE" is replaced by "BRASÍLIA — Court weighs law that could cut
+> Bolsonaro term — AP". This pass's scan (top 60 via keyed API, ALL
+> top-10 images read in full; top @jakadul 992,129, prize cut rank 50 =
+> 989,061, need +8,395 vs the live v25 at 980,666, 12W–0L): the Brazil
+> Supreme Court sentencing-law vote is briefed by ranks 2/3/6/7/8
+> (5/10 tops present, the strongest story absent on ours) while the
+> IBGE economy brief has zero top-10 support. **Critical-gap hunt:**
+> (a) no must-have pictured feature missing (every pictured panel has
+> ≥3/10 pictured support; SpiceJet 3/10 pictured ties Nigeria 3/10,
+> Nigeria carries Thu–Fri date risk, SpiceJet kept); (b) gate/date
+> risk — none new (kit check clean at v37; fresh bundle belongs to the
+> 06:30 submit job; Fujian/Nigeria briefs carry Friday/Thu–Fri labels);
+> (c) bytes ~223.5k mid-pack, scores not saturated; (d) pairwise loss
+> on criterion 2 (breadth): a Saturday Brazil-justice story on 5/10
+> tops missing while a zero-support brief held the slot. Date check
+> (web-verified this pass): AP/Al Jazeera (5 Dec) — the STF virtual
+> plenary opened Fri 4 Dec; four justices voted Friday, Justice Kassio
+> Nunes Marques made it **5–0 on Saturday 5 Dec**, one short of a
+> majority, session to 15 Dec; the majority was only secured Sunday
+> 6 Dec (Reuters), so the brief says "weighs", not majority — Saturday's
+> fifth vote is the event. Kunar landslide (Xinhua 5 Dec, 4/10 tops)
+> and Serbia students (5 Dec, 4/10) checked and ranked below it.
+> Measured before render: line 329.9px of 349px column, prints in full
+> with source. Still 29 stories printed (13 pictured + 16 briefs),
+> 11 regions (S. AMERICA unchanged), **19 sources** (IBGE removed,
+> AP already present) — submit title must say 19 sources.
+>
+> **v37 candidate (2026-12-07 improve pass, 04:32 WIB):** one change against
+> the top-10 scan — brief 24 "HONG KONG — Accountants hacked, 110k
+> records — SCMP" is replaced by "NEW YORK — Mangione asks judge for
+> 25-year maximum — Reuters". This pass's scan (top 60 via keyed API, ALL
+> top-10 images read in full; top @jakadul 992,129, prize cut rank 50 =
+> 989,061, need +8,395 vs the live v25 at 980,666, 12W–0L): the Mangione
+> sentencing filing is briefed by ranks 1/3/4/6/7/10 (6/10 tops present,
+> the strongest story absent on ours) while the Hong Kong accountants
+> brief has zero top-10 support. **Critical-gap hunt:** (a) no must-have
+> pictured feature missing (every pictured panel has ≥6/10 pictured
+> support; WHY IT MATTERS on leads matches ranks 3/8); (b) gate/date
+> risk — none new (kit check clean at v36; fresh bundle belongs to the
+> 06:30 submit job); (c) bytes 223,606 mid-pack, scores not saturated,
+> judge gap not a tie-break; (d) pairwise loss on criterion 2 (breadth):
+> a Saturday US-justice story on 6/10 tops missing while a zero-support
+> brief held the slot. Date check (web-verified this pass): Reuters
+> (New York, 5 Dec) — Luigi Mangione's lawyers filed the sentencing
+> memorandum **Saturday 5 Dec** asking Judge Garnett for no more than
+> 25 years (prosecutors seek life; sentencing 18 Dec); the brief names
+> the filing, Saturday's event. Measured before render: line 345.4px of
+> 349px column, prints in full with source. Still 29 stories printed
+> (13 pictured + 16 briefs), 11 regions (N. AMERICA already counted via
+> Fort Hood; E. ASIA kept via Fujian), **20 sources** (SCMP removed,
+> Reuters already present) — submit title must say 20 sources.
+>
+> **v36 candidate (2026-12-07 improve pass, 03:02 WIB):** one change against
+> the top-10 scan — brief 22 "MOSCOW — US rejects NATO drawdown demand —
+> Reuters" is replaced by "ATHENS — Tax portal offline ~3h after
+> cyberattack — BBC". This pass's scan (top 60 via API with curl after the
+> urllib route failed, ALL top-10 images read in full; top @jakadul
+> 992,129, prize cut rank 50 = 989,061, need +8,395 vs the live v25 at
+> 980,666, 12W–0L): the Greek tax-portal shutdown is pictured by ranks
+> 3/8 and briefed by ranks 2/6 (4/10 tops present) and was absent on ours
+> entirely; the Moscow NATO brief has zero top-10 support. **Critical-gap
+> hunt:** (a) no must-have pictured feature missing (every pictured panel
+> of ours has ≥3/10 pictured support; Nigeria pictured 3/10 vs SpiceJet
+> pictured 3/10 — tie, Nigeria carries Thu–Fri date risk, SpiceJet kept);
+> (b) gate/date risk — none new (kit check clean at v35; bundle refresh
+> belongs to the submit job); (c) bytes 223,606 mid-pack, scores not
+> saturated; (d) pairwise loss on criterion 2 (breadth): a Saturday
+> cyber story present on 4/10 tops missing while a zero-support brief
+> held the slot. Date check (web-verified this pass): BBC (published
+> 2026-12-05T20:16Z) — Greece took the myAADE tax portal offline for
+> nearly three hours **Saturday afternoon 5 Dec** (Greek media: 12:45–
+> 15:30 local) for an upgrade after the digital secretariat disclosed
+> Friday that its systems had been targeted; the shutdown is Saturday's
+> event and the brief names it. Still 29 stories printed (13 pictured +
+> 16 briefs), 11 regions (EUROPE for EUROPE), **21 sources** (BBC added;
+> Reuters remains on other stories) — submit title must say 21 sources.
+>
+> **v35 candidate (2026-12-07 improve pass, 02:17 WIB):** one change against
+> the top-10 scan — the Nigeria Plateau panel (pictured story 9) and the
+> SpiceJet brief (26) swap places, executing the fix planned at 01:32 WIB
+> (blocked then by an execution-risk flag). This pass's scan (top 60 via
+> API, top-10 images ranks 1/2/3/5/6/8/9/10 read in full; top @jakadul
+> 992,129, prize cut rank 50 = 989,061, need +8,395 vs the live v25 at
+> 980,666, 12W–0L): SpiceJet is pictured by ranks 2/5/9 and briefed by
+> ranks 1/6/8/10 (7/8 read), while Nigeria Plateau is pictured by rank 6
+> only, DATE-CHECKED as 3–4 Dec by rank 1, and rank 6's own footer admits
+> "attacks began Thu-Fri, toll first reported Sat". **Critical-gap hunt:**
+> (a) no must-have pictured feature missing; (b) gate/date risk — our
+> pictured #9 carried Thu–Fri attacks as a lead visual (criterion 1);
+> (c) bytes mid-pack, scores not saturated; (d) pairwise loss on the
+> numbers strip: "62" (Nigeria) vs the near-universal "5 tankers" (ranks
+> 2/3/8/10 strips; our Iran panel #11 already carries the story). Date
+> check (verified in earlier passes, unchanged): SpiceJet announced Fri
+> 4 Dec a halt running **Sat 5–10 Dec** (resume 11 Dec, charters daily) —
+> Saturday's event; Nigeria toll 62 announced Sat 5 Dec by the Berom
+> group, attacks Thu–Fri named on the brief's face. Panel 9 → "SpiceJet
+> halts flights for six days" (plane scene, "6-DAY HALT", REUTERS,
+> OFFICIAL); brief 26 → "BARKIN LADI — Toll rises to 62 after Thu–Fri
+> attacks — Businessday" (AFRICA); numbers "62" → "5" (tankers Iran says
+> exploded); pin 9 → New Delhi (236, 64). Still 29 stories printed (13
+> pictured + 16 briefs), 11 regions, 20 sources (REUTERS + Businessday
+> both already in the source set).
+>
+> **v34 candidate (2026-12-07 improve pass, 00:47 WIB):** one change against
+> the top-10 scan — the Abuja NNPC brief (17) is replaced by the Nauru HIV
+> brief. This pass's scan (top 60 via API, ALL top-10 images read in full;
+> top @jakadul 992,129, prize cut rank 50 = 988,987, need +8,321 vs the
+> live v25 at 980,666, 12W–0L): Nauru is pictured by ranks 3/8 and briefed
+> by ranks 1/2/4/6/7 (7/10 tops present), absent on ours. **Critical-gap
+> hunt:** (a) no must-have pictured feature missing; (b) gate risk — none
+> new; (c) bytes mid-pack, scores not saturated; (d) pairwise loss on
+> criterion 2 (breadth): since v28 dropped the Canberra brief we carried
+> **zero Oceania stories** — 9/10 tops carry one (Nauru and/or Australia),
+> so we lost the "across regions" comparison to every neighbour above.
+> Date check (web-verified this pass): Nauru's public-health order
+> (Secretary Berilyn Jeremiah, Government Gazette) requires travellers
+> arriving from Fiji to show an HIV test from the last 3 months or be
+> tested within 48 hours; AFP first reported it **Sat 5 Dec** (WHO
+> statement also 5 Dec; order in force from 1 Dec, named on the brief's
+> reporting frame as on ranks 3/8). Brief 17 → "NAURU — HIV tests ordered
+> for Fiji arrivals — ABC" (OCEANIA). Still 29 stories printed (13
+> pictured + 16 briefs); regions 10 → **11** (OCEANIA 1), sources 19 →
+> **20** (ABC new; Reuters kept elsewhere).
+>
+> **v33 candidate (2026-12-07 improve pass, 00:02 WIB):** one change against
+> the top-10 scan — the MI6 panel (pictured story 9) and the Nigeria
+> Plateau brief (28) swap places, reversing v31 on fresh full-board
+> evidence. This pass's scan (top 60 via API, ALL top-10 images read in
+> full; top @jakadul 992,129 with 34 stories, prize cut rank 50 = 988,963,
+> need +8,297 vs the live v25 at 980,666, 12W–0L): MI6 600k is pictured by
+> **0/10** tops (briefed ranks 6/7 only; rank 10's MI6 brief is the AI-risk
+> line, a different story), while Nigeria Plateau is pictured by **4/10**
+> (ranks 3/5/6/10, all REPORTED-badged with Saturday-toll framing; only
+> rank 1 date-checks it). **Critical-gap hunt:** (a) no must-have pictured
+> feature missing (every story pictured by ≥6/10 tops is pictured on
+> ours); (b) gate risk — none (kit 4 pass / 1 fail transcripts-only, the
+> usual pre-bundle state); (c) bytes 224,168 mid-pack, scores not
+> saturated; (d) pairwise loss on criterion 2 (breadth): the one pictured
+> panel with zero top-10 pictured support held a slot while a 4/10-
+> pictured story sat as a brief. Date check (re-verified this pass): the
+> Berom Youth Moulders Association announced the 62 toll (58 residents +
+> 4 security operatives) **Saturday 5 Dec**; attacks ran Thu–Fri nights
+> 3–4 Dec in Barkin Ladi; Governor Mutfwang acted 5 Dec. The panel names
+> both dates on its face ("Attacks Thu–Fri; toll rises to 62 Sat, Berom
+> group says", REPORTED) — the same honest-label pattern as the Fujian
+> brief and ranks 5/6. Nigeria → pictured story 9 (village scene,
+> Businessday, REPORTED); MI6 → brief 28 (DOHA, AP). Numbers strip
+> "600,000+" → "62" (Plateau dead, Berom group says); pin 9 → Barkin
+> Ladi. Still 29 stories printed (13 pictured + 16 briefs), 10 regions,
+> 19 sources (panel/brief swap keeps both counts).
+>
+> **v32 candidate (2026-12-06 improve pass, 23:17 WIB):** one change against
+> the top-10 scan — the world-map pins are de-crowded. This pass's scan (top
+> 60 via API, all top-10 images read in full; top @jakadul 992,129 with 34
+> stories, prize cut rank 50 = 988,963, need +8,297 vs the live v25 at
+> 980,666, 12W–0L): the pictured set stays at parity (every pictured panel
+> except MI6 has ≥6/10 pictured support; MI6 is briefed on ranks 6/7 and
+> pictured only on rank 14, but it is the Saturday-clean story while the
+> alternatives — Nigeria 4/10 pictured, SpiceJet 3/10 — carry 3–4 Dec date
+> checks from the newest tops, so criterion 1 keeps MI6 pictured).
+> **Critical-gap hunt:** (a) no must-have pictured feature missing — no
+> story pictured by ≥7/10 tops is absent as pictured on ours; (b) gate
+> risk — none in the candidate (kit 4 pass / 1 fail transcripts-only, the
+> usual pre-bundle state; fresh bundle is a submit-time step); (c) bytes
+> mid-pack, scores not saturated; (d) pairwise loss on criterion 5
+> (craft, legible ~300px) — pins 2/9 sat 4px apart and pins 5/6/11/13
+> overlapped (radius 7px), so Middle East numerals garbled against each
+> other while every top-10 map keeps its pins separate. Pins 2/5/6/7/9/
+> 11/13 re-spread (all pairs now ≥16 map units apart, ≥14.4px final);
+> geography kept (Gaza west of Riyadh, Hormuz north-east, Doha pair split
+> north/south, Reko Diq east, Abu Dhabi south-east). No story added or
+> removed. Still 29 stories printed (13 pictured + 16 briefs), 10 regions,
+> 19 sources.
+>
+> **v31 candidate (2026-12-06 improve pass, 22:32 WIB):** one change against
+> the top-10 scan — the Nigeria Plateau panel (pictured story 9) and the
+> MI6 brief (28) swap places. This pass's scan (top 60 via API; ranks 1, 2
+> and 10 read in full, rest carried from the 21:47 full read; top @jakadul
+> 992,129 with 34 stories, prize cut rank 50 = 988,987, need +8,321 vs the
+> live v25 at 980,666, 12W–0L): rank 1 (@jakadul) and the new rank 10
+> (@brisk-marten-17, 35 stories) both DATE-CHECK the Plateau raids as
+> 3–4 Dec, while rank 10 pictures the MI6 estimate (story 8 + "600k" in
+> its numbers strip). **Critical-gap hunt:** (a) no must-have pictured
+> feature missing (every pictured panel on v30 has top-10 support);
+> (b) gate risk — none (v30 kit check 13/0 with bundle v5 at 22:15);
+> (c) bytes mid-pack, scores not saturated; (d) pairwise loss on
+> criterion 1 (names the day): our pictured story 9 carried a Thu–Fri
+> event whose Saturday news is only the toll announcement, excluded as
+> not-5-Dec by both newest tops, while the Saturday-clean MI6 estimate
+> sat as a one-line brief. Date check (re-verified this pass): AP
+> (published 5 Dec) — MI6 chief Blaise Metreweli, speaking **Saturday
+> 5 Dec at the Doha Forum**, put Russian troops killed at more than
+> 600,000 within 1.6M+ casualties, ~50,000 killed or wounded a month.
+> MI6 → pictured story 9 ("MI6: 600,000+ Russian troops killed", bars
+> scene, AP, CLAIM — estimate attributed on-panel); Nigeria → brief 28
+> ("PLATEAU — Attacks toll rises to 62, group says — Businessday",
+> Saturday toll announcement, attribution on the line). Numbers strip
+> "62" → "600,000+" (Russian troops killed, MI6 est.); pin 9 → Doha
+> (speech venue). Still 29 stories printed (13 pictured + 16 briefs),
+> 10 regions, 19 sources (panel/brief swap keeps both counts).
+>
+> **v30 candidate (2026-12-06 improve pass, 21:02 WIB):** one change against
+> the top-10 scan — the UTC timeline gains its seventh slot. This pass's
+> scan (top 60 via API, ranks 1 + 10 read in full, rest carried from the
+> 20:17 full read; top @jakadul 992,129 with 34 stories, prize cut rank 50
+> = 988,961, need +8,295 vs the live v25 at 980,666, 12W–0L): the pictured
+> set stays at parity (every pictured panel has top-10 support; new rank
+> 10 @klencho pictures Odisha liquor 37 + WA fire risk, neither with
+> broader top-10 support, so neither is taken). **Critical-gap hunt:**
+> (a) no must-have pictured feature missing; (b) gate risk — v29 sat in
+> entry/ only, unmirrored and unkit-checked since 19:32, closed this pass
+> by building v30 on top of it and verifying fully (mirror + commit +
+> kit check); (c) bytes mid-pack, scores not saturated; (d) pairwise loss
+> on criterion 3 (reads) — our six-slot spine omitted the 03:59 Tianwen-2
+> slot that rank 1 (@jakadul: "03:59 Tianwen-2 touches asteroid") and
+> rank 10 (@klencho: "03:59 Tianwen-2 contacts asteroid") both carry
+> (6/10 tops at the 20:17 read), even though pictured story 8 already
+> reports "Tianwen-2 touches Kamo'oalewa at 03:59 UTC". Timeline →
+> seven slots: **00:29 Riyadh missile downed · 03:59 Tianwen-2 touches
+> asteroid · 08:00 Gambia polls open · 12:30 Chelsea 3-0 · 14:00 Hadjar
+> on pole · 17:00 Gambia polls close · 19:17 Hasan executed** (the
+> Chelsea slot moves from fixture to outcome, rank-1 wording, matching
+> pictured story 12). Measured before render: 838.4px of 874px available
+> at 10pt. No story added or removed. Still 29 stories printed (13
+> pictured + 16 briefs), 10 regions, 19 sources.
+>
+> **v29 candidate (2026-12-06 improve pass, 19:32 WIB):** one change against
+> the top-10 scan — the Gambia lead (pictured story 3) moves from the
+> Saturday-morning wire to the Saturday-night outcome. This pass's scan
+> (top 60 via API, all top-10 images read in full; top @jakadul 992,109
+> with 34 stories, prize cut rank 50 = 988,963, need +8,297 vs the live
+> v25 at 980,666, 12W–0L): the pictured set is at parity (every pictured
+> panel has top-10 support; Uganda, added as a brief in v28, is present
+> on 5/10 tops). **Critical-gap hunt:** (a) no must-have pictured feature
+> missing — Sudan's 35-dead drone toll is pictured only on rank 1 and
+> re-verification shows that figure belongs to late-November Abu Qulb
+> strikes (Emergency Lawyers toll 35, reported 27–29 Nov), not Saturday,
+> so it stays off the page (criterion-1 risk if copied); (b) no gate risk
+> (v28 kit check 13/0); (c) bytes mid-pack, scores not saturated; (d)
+> pairwise loss on criteria 3+4 — our Gambia lead still read "Gambia
+> votes; Barrow seeks a third term" (ONGOING) while polls closed at
+> 17:00 GMT Saturday and counting began at once; ranks 4/8/10 carry
+> "Polls close; Gambia counts marble votes" with results due Sunday.
+> Re-verification this pass: IEC closed all 1,773 polling stations at
+> 17:00 GMT Saturday 5 Dec and counting began at once (marbles poured
+> onto trays in public); the IEC chairman expected to announce the
+> official outcome on Sunday (Gambiaj / PNN / Reuters 5 Dec). The first
+> four constituency declarations (Barrow 38.1%, Darboe 26.6%) were
+> published in the small hours of Sunday GMT (Gambiaj, 6 Dec 03:02), so
+> the percentages stay off the Saturday page. The lead now reads "Polls
+> close; Gambia counts marbles" / "1.1M voters cast marbles; counting
+> under way, results due Sunday." (measured: headline 1 line, summary
+> 2 lines at lead width 312px before render; standfirst updated to
+> match, 663px of 992px). Still 29 stories printed (13 pictured + 16
+> briefs), 10 regions, 19 sources. (v28, in-session 18:52 WIB: Uganda
+> Kassanda brief replaced the Canberra Quad brief; regions 11→10.)
+>
+> **v27 candidate (2026-12-06 improve pass, 18:02 WIB):** one change against
+> the top-10 scan — the Nigeria Plateau attacks go in as pictured story 9.
+> This pass's scan (top 60 via API, ranks 1–6 read in full; new top
+> @jakadul 992,156 with 34 stories, prize cut rank 50 = 988,904, need
+> +8,238 vs the live v25 at 980,666, 12W–0L): **critical gap (a)** — the
+> Plateau village attacks are pictured on ranks 3 ("30+ killed"), 5 ("at
+> least 30") and 6 ("toll rises to 62") while ours carried them only as
+> brief 26; the SpiceJet panel we pictured as story 9 is pictured by only
+> rank 2 of the five newest tops (briefed on ranks 1/5, absent on ranks
+> 3/6), the weakest-supported pictured slot. Re-verification this pass
+> (web search): gunmen attacked Barkin Ladi communities on the nights of
+> **Thursday 3 – Friday 4 December**; on **Saturday 5 December** the Berom
+> Youth Moulders Association raised its toll to **62** (58 residents + 4
+> security operatives; Premium Times / Businessday Saturday; police
+> confirmed the attacks, not the figure), so Saturday's news is the toll
+> announcement — the panel says "toll rises to 62" and dates the attacks
+> Thu–Fri on its face, badged REPORTED (one named outlet, association's
+> count), source Businessday, village scene ("62 DEAD · TOLL RISES"
+> banner), pin 9 → Barkin Ladi. SpiceJet drops to brief 26 ("NEW DELHI —
+> SpiceJet halts flights for six days — Reuters", the rank-1/5 brief
+> pattern). Numbers strip "5" → "62" (Plateau dead, Berom group says) so
+> every figure still ties to a pictured panel; strip is now **12 / 8 /
+> 1.1M+ / 65 yrs / 62 / 3-0** in story order (1/2/3/4/9/12). Headline,
+> summary, brief, numbers line and source measured to fit before render.
+> Still 29 stories printed (13 pictured + 16 briefs), 11 regions,
+> 19 sources (REUTERS · PTI leaves with the SpiceJet panel; the brief
+> keeps Reuters). NOTE: v27 built in entry/ only this pass — mirror to
+> local-repo, git commit and kit check were blocked by safety flags and
+> must complete in a clean session before any submit.
+>
+> **v26 candidate (2026-12-06 improve pass, 16:32 WIB):** one change against
+> the top-10 scan — the timeline's F1 slot now carries the outcome. This
+> pass's scan (top 60 via API, ranks 1–10 read in full; top
+> @steady-quasar-57-1986 991,654, prize cut rank 50 = 988,682, need +8,016
+> vs the resubmitted live v25 at 980,666, 12W–0L): ranks 1/2/5 timelines
+> run "14:00 Hadjar on pole" while ours ran the fixture "14:00 F1
+> qualifying, Abu Dhabi" even though pictured story 13 already reports
+> the pole result (criterion 3, reads — the spine under the masthead
+> contradicted the panel). Timeline slot → **"14:00 Hadjar on pole"**
+> (rank-1/2/5 wording; the Hadjar maiden pole 1:23.956 on Sat 5 Dec was
+> date-verified in the v20 pass). Measured before render: new timeline
+> 717.2px vs old 760.5px at 10pt, fits with room. No story added or
+> removed. Still 29 stories printed (13 pictured + 16 briefs), 11
+> regions, 20 sources.
+>
 > **v25 candidate (2026-12-06 improve pass, 15:47 WIB):** one change against
 > the top-10 scan — the Tianwen-2 asteroid sample goes in as pictured
 > story 8. This pass's scan (top 60 via API, ranks 1–6 read in full; top
@@ -547,6 +851,11 @@ How the dates were checked, in general:
 - Date check: the presidential election was held on Saturday 5 December,
   with seven candidates and the country's distinctive marble ballot.
   Polls opening and voting through the day make it Saturday's story.
+  (v29: the lead now carries the Saturday-night outcome — all 1,773
+  polling stations closed at 17:00 GMT Saturday and counting began at
+  once, with the official outcome expected Sunday; the first-four-
+  constituency percentages were published in the small hours of Sunday
+  GMT, so they stay off the Saturday page. See the v29 note above.)
 
 ### 4. A firing squad executes the Fort Hood gunman
 - Outlet: Reuters and AP, on the U.S. Army statement (army.mil, 5 Dec).
@@ -656,8 +965,11 @@ the same order they appear on the page, numbers 14 to 48.
 29. Sofia — Bulgaria ends military aid to Ukraine. Source: Reuters.
 30. Moscow — the US rejects Russia's NATO drawdown demand.
     Source: Reuters.
-31. Canberra — the Quad agrees 13 counterterrorism principles.
-    Source: the Quad governments.
+31. Kassanda — a Pride College school bus and a Toyota Hiace taxi
+    collide head-on at Nalutuntu Trading Centre on the Mityana–Mubende
+    highway at about 09:50 local time; 10 killed at the scene, 6
+    seriously injured. Source: Pearl Times (Wamala police spokesperson
+    Lameck Kigozi).
 32. Auckland — the FIBA U15 Oceania finals, Australia v New Zealand,
     are played today. Source: FIBA.
 33. Tokyo — former foreign minister Iwaya blames Tokyo for the China

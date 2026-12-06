@@ -44,8 +44,8 @@ LEADS = [
      "Troops clear Barrick camp; 7 gunmen dead, 1,000+ evacuated.",
      "A giant copper-gold find.",
      "AP · REUTERS", "CONFIRMED", "mine", "S. ASIA"),
-    ("BANJUL · ELECTION", "Gambia votes; Barrow seeks a third term",
-     "1.1M voters, seven candidates and a marble ballot as Barrow bids for five more years.",
+    ("BANJUL · ELECTION", "Polls close; Gambia counts marbles",
+     "1.1M voters cast marbles; counting under way, results due Sunday.",
      "In power since 2017.",
      "FT · IEC", "ONGOING", "ballot", "AFRICA"),
 ]
@@ -66,9 +66,9 @@ PANELS = [
     ("SPACE · ASTEROID", "China probe grabs first asteroid sample",
      "Tianwen-2 touches Kamo'oalewa at 03:59 UTC; samples return 2027.",
      "CNSA", "OFFICIAL", "asteroid", "SPACE"),
-    ("NEW DELHI · AVIATION", "SpiceJet halts flights for six days",
-     "Scheduled flights paused 5–10 Dec; charters still run.",
-     "REUTERS · PTI", "OFFICIAL", "plane", "S. ASIA"),
+    ("INDIA · AVIATION", "SpiceJet halts flights for six days",
+     "Cash-strapped carrier suspends schedules 5–10 Dec; charters run.",
+     "REUTERS", "OFFICIAL", "plane", "S. ASIA"),
     ("VENEZUELA · POLITICS", "Stones thrown at Machado's convoy",
      "Stones and bottles hit convoy; no injuries.",
      "REUTERS", "CONFIRMED", "convoy", "S. AMERICA"),
@@ -91,16 +91,16 @@ BRIEFS = [
     ("TEHRAN", "Pakistan PM offers to host US–Iran talks", "Reuters", "M. EAST"),
     ("RED SEA", "US destroys second Iranian sea drone", "Reuters", "M. EAST"),
     ("BEIRUT", "13 detained, 5 soldiers wounded", "Reuters", "M. EAST"),
-    ("ABUJA", "NNPC refinery deal signed", "Reuters", "AFRICA"),
-    ("BRASÍLIA", "Brazil economy shrinks 0.4%", "IBGE", "S. AMERICA"),
+    ("NAURU", "HIV tests ordered for Fiji arrivals", "ABC", "OCEANIA"),
+    ("BRASÍLIA", "Court weighs law that could cut Bolsonaro term", "AP", "S. AMERICA"),
     ("GUANARE", "González joins Coromoto pilgrimage", "Reuters", "S. AMERICA"),
     ("FUJIAN", "Tunnel fire Fri 23:50 kills 26; toll confirmed Sat", "Xinhua", "E. ASIA"),
     ("GLOBAL", "Bitcoin slides to $42,000 Saturday low", "CoinGecko", "WORLD"),
-    ("MOSCOW", "US rejects NATO drawdown demand", "Reuters", "EUROPE"),
-    ("CANBERRA", "Quad agrees 13 counterterror principles", "Quad", "OCEANIA"),
-    ("HONG KONG", "Accountants hacked, 110k records", "SCMP", "E. ASIA"),
+    ("ATHENS", "Tax portal offline ~3h after cyberattack", "BBC", "EUROPE"),
+    ("KASSANDA", "Bus and taxi crash kills 10", "Pearl Times", "AFRICA"),
+    ("NEW YORK", "Mangione asks judge for 25-year maximum", "Reuters", "N. AMERICA"),
     ("KUALA LUMPUR", "AirAsia Move cuts 30% of staff", "Reuters", "SE ASIA"),
-    ("PLATEAU", "Attacks toll rises to 62, group says", "Businessday", "AFRICA"),
+    ("BARKIN LADI", "Toll rises to 62 after Thu–Fri attacks", "Businessday", "AFRICA"),
     ("MONTEVIDEO", "Mercosur clash; Lula warns of solo deals", "FT", "S. AMERICA"),
     ("DOHA", "MI6: 600,000+ Russian troops killed", "AP", "M. EAST"),
     ("BOLIVIA", "Diesel strike enters day six", "Reuters", "S. AMERICA"),
@@ -117,9 +117,10 @@ NUMBERS = [
 
 TIMELINE = [
     ("00:29", "Riyadh missile downed"),
+    ("03:59", "Tianwen-2 touches asteroid"),
     ("08:00", "Gambia polls open"),
-    ("12:30", "Chelsea–Liverpool"),
-    ("14:00", "F1 qualifying, Abu Dhabi"),
+    ("12:30", "Chelsea 3-0"),
+    ("14:00", "Hadjar on pole"),
     ("17:00", "Gambia polls close"),
     ("19:17", "Hasan executed"),
 ]
@@ -837,18 +838,18 @@ CONTINENTS = [
 ]
 PINS = {  # story number -> (x, y) inside map box
     1: (170, 38),   # Kyiv / Kaniv, Ukraine (merged strikes + cuts lead)
-    2: (210, 56),   # Reko Diq, Balochistan
+    2: (220, 56),   # Reko Diq, Balochistan
     3: (142, 66),   # Banjul, The Gambia
     4: (56, 52),    # Fort Hood
-    5: (190, 58),   # Riyadh
-    6: (202, 66),   # Doha, Qatar
-    7: (172, 58),   # Gaza (Levant coast, west of Riyadh pin 5)
+    5: (188, 60),   # Riyadh
+    6: (196, 74),   # Doha, Qatar
+    7: (166, 56),   # Gaza (Levant coast, west of Riyadh pin 5)
     # story 8 (Tianwen-2 asteroid sample) happened in space: no pin
-    9: (224, 62),   # New Delhi (SpiceJet)
+    9: (236, 64),   # New Delhi (SpiceJet halt)
     10: (60, 88),   # Venezuela (Machado convoy, Lara -> Guanare)
-    11: (196, 50),  # Strait of Hormuz (Iran tanker claim, eastern strait)
+    11: (192, 40),  # Strait of Hormuz (Iran tanker claim, eastern strait)
     12: (146, 33),  # London (Chelsea v Liverpool, Stamford Bridge)
-    13: (214, 72),  # Abu Dhabi (F1 qualifying, Yas Marina)
+    13: (212, 74),  # Abu Dhabi (F1 qualifying, Yas Marina)
 }
 
 
@@ -900,7 +901,7 @@ def main():
     mf = F(SERIF_B, 58)
     d.text(((W - d.textlength(mast, font=mf)) / 2, 28), mast, font=mf, fill=INK)
     stand = ("Russian strikes kill 12 in Ukraine, Reko Diq siege ends, "
-             "Gambia votes, Fort Hood gunman executed.")
+             "Gambia counts marbles, Fort Hood gunman executed.")
     d.text(((W - d.textlength(stand, font=F(SERIF, 15))) / 2, 94), stand,
            font=F(SERIF, 15), fill=(60, 60, 68))
 
