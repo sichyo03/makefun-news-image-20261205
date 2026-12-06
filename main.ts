@@ -2,7 +2,7 @@
 // The front page is drawn ahead of time by draw_frontpage.py and kept
 // beside this file as entry.png; this program copies it to the output
 // directory the grader reads. No network, no dependencies.
-// (48 stories, 12 regions, 13 drawn scenes — see stories.md.)
+// (29 stories, 13 drawn scenes — see stories.md.)
 import { copyFileSync, existsSync, mkdirSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

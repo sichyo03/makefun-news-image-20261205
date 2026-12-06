@@ -6,9 +6,10 @@
 
 Entry for the make.fun bounty [Sum up 5 December's world news in one image](https://make.fun/bounty/news-image-20261205):
 one 1024×1024 broadsheet front page summing up Saturday 5 December 2026 —
-48 stories across 12 regions, every one happened or first reported that day,
+29 stories across 11 regions, every one happened or first reported that day,
 each panel with a named source and a "how sure" badge (OFFICIAL / CONFIRMED /
-REPORTED / CLAIM / ONGOING), a world map with the 13 pictured stories pinned,
+REPORTED / CLAIM / ONGOING), a world map with the pictured stories pinned
+(the Tianwen-2 asteroid sample happened in space, so story 8 has no pin),
 plus a DATE CHECK footer listing the big stories from other days (the EU budget
 summit collapse, China's satellite weapon test, Trump's $1.5tn defence budget)
 that were deliberately left out because they are not 5 December news.
